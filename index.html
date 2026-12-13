@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Velix7 Player</title>
+  <style>
+    body{margin:0;font-family:sans-serif;background:#10141B;color:#F3F6FA}
+    main{max-width:760px;margin:0 auto;padding:40px 20px}
+    .card{background:#181F2A;border-radius:14px;padding:20px;margin:20px 0}
+    a.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:#F5A623;color:#10141B;font-weight:700;text-decoration:none}
+    p,li{color:#A7B4C4;line-height:1.5}
+    footer{margin-top:36px;font-size:14px;color:#A7B4C4}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Velix7 Player</h1>
+    <p>Reprodutor de mídia para Smart TV. Não inclui canais, filmes nem assinaturas.</p>
+    <div class="card">
+      <h2>Enviar playlist autorizada</h2>
+      <p>Abra o painel com o código exibido na TV.</p>
+      <a id="activate-link" class="btn" href="http://localhost:3000/ativar">Abrir ativação</a>
+    </div>
+    <div class="card">
+      <h2>Plataformas</h2>
+      <ul>
+        <li>LG webOS — em preparação</li>
+        <li>Samsung Tizen — fase 2</li>
+        <li>Android TV — planejado</li>
+      </ul>
+    </div>
+    <footer>Velix7 Player · Helpdesk Soluções Tecnológicas · <a href="privacidade.html" style="color:#F5A623">Privacidade</a></footer>
+  </main>
+  <script>
+    const h = location.hostname || "localhost";
+    document.getElementById("activate-link").href = `http://${h}:3000/ativar`;
+  </script>
+</body>
+</html>
